@@ -1,0 +1,7 @@
+{
+  "name": "Copy of AI Fraction Tutor for Grade 6",
+  "description": "An interactive AI tutor that provides step-by-step guidance for learning fractions, featuring real-time self-efficacy detection via webcam to offer personalized encouragement and support.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
